@@ -223,8 +223,11 @@ To have the new image type appear in the front-end user interface, the suffix ne
 |                         | saveThumbnails                     | Save thumbnails for easier viewing. This needs to be completed for the UI to work                                                                                                                                                                                            | 
 
 
+# 8. Updates
 
-# 8. Final notes
+2018-07-18: Added the functionality that pixel level metrics (e.g., number of blurry pixels) can be reported as aboslute numbers, relative to the mask size, or relative to the previous mask area. see [issue #115](https://github.com/choosehappy/HistoQC/issues/115)
+
+# 9. Final notes
 
 Below is a small list of additional tricks which may be useful:
 
