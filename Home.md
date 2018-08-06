@@ -120,11 +120,11 @@ If the analysis and data is performed on a remote server, it is possible to view
 
 1. Download a local copy of the results.tsv file
 
-2. Make sure the HistoQC/currentVersion/Data directory contains a link (or copy) of the directory created by the qc\_pipeline.py
+2. Make sure the HistoQC/UserInterface/Data directory contains a link (or copy) of the directory created by the qc\_pipeline.py
 
 3. Launch a python simple HTTP server (this is a build-in python module), and note the port it is listening on:
 
-HistoQC/currentVersion$ python -m SimpleHTTPServer
+HistoQC/UserInterface$ python -m SimpleHTTPServer
 
 Serving HTTP on 0.0.0.0 port 8000 ...
 
