@@ -221,6 +221,7 @@ To have the new image type appear in the front-end user interface, the suffix ne
 |                         | finalProcessingArea                | "Removes larger islands from the output mask, e.g., isolated pieces of tissue"                                                                                                                                                                                               | 
 | SaveModule.py           | saveFinalMask                      | Saves both the output mask from HistoQC but also the overlay on the original image                                                                                                                                                                                           | 
 |                         | saveThumbnails                     | Save thumbnails for easier viewing. This needs to be completed for the UI to work                                                                                                                                                                                            | 
+| AnnotationModule.py  |  xmlMask | Loads an Aperio XML file to mask out regions of the image, limitating artifact detection and metric computation to solely regions of interest |
 
 
 # 8. Updates
