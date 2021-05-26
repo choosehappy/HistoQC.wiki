@@ -224,11 +224,7 @@ To have the new image type appear in the front-end user interface, the suffix ne
 | AnnotationModule.py  |  xmlMask | Loads an Aperio XML file to mask out regions of the image, limitating artifact detection and metric computation to solely regions of interest |
 
 
-# 8. Updates
-
-2018-07-18: Added the functionality that pixel level metrics (e.g., number of blurry pixels) can be reported as aboslute numbers, relative to the mask size, or relative to the previous mask area. see [issue #115](https://github.com/choosehappy/HistoQC/issues/115)
-
-# 9. Final notes
+# 8. Final notes
 
 Below is a small list of additional tricks which may be useful:
 
