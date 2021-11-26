@@ -116,21 +116,17 @@ After the model is trained, it is retained in memory, and is applied at the appr
 
 # 5.Remotely Viewing
 
-If the analysis and data is performed on a remote server, it is possible to view the results in the UI without downloading a copy of all of the output images locally. This is slightly more complex, but not overly burdensome
+If the analysis and data is performed on a remote server, it is possible to view the results in the UI without downloading a copy of all of the output images locally. First download a local copy of the results.tsv file.
 
-1. Download a local copy of the results.tsv file
+Then one simply needs to start the histoqc user interface server using 
 
-2. Make sure the HistoQC/UserInterface/Data directory contains a link (or copy) of the directory created by the qc\_pipeline.py
+```
+python -m histoqc.ui
+```
 
-3. Launch a python simple HTTP server (this is a build-in python module), and note the port it is listening on:
+and connect to the UI in a web browser by going to http://[IP_ADDRESS_REMOTE_MACHINE]:8000 and select the associated results.tsv
 
-HistoQC/UserInterface$ python -m SimpleHTTPServer
-
-Serving HTTP on 0.0.0.0 port 8000 ...
-
-4. Go to [http://ip\_address:8000](http://ip_address:8000), you should be able to see the HistoQC user interface, from there select the result file you downloaded locally.
-
-5. Interact with user interface in the normal fashion
+Interacting with user interface should be done in a normal fashion afterward.
 
 # 6.Extending HistoQC
 
@@ -229,13 +225,3 @@ To have the new image type appear in the front-end user interface, the suffix ne
 Below is a small list of additional tricks which may be useful:
 
 1. In the config file, filenames are relative to the working directory, not the base directory. So either use absolute filenames or, the preferred way is to run histoqc from the histoqc directory and have as input the remote location of input files.
-
-2. Since the user interface is not hosted, the files it needs are all required to be in exact locations. In the case of output files, there should be a directory inside ./UserInterface/Data which contains the output for the particular dataset run (or a link to that directory).  For example, a thumbnail for a run using this command:
-
-C:/Research/code/HistoQC/qc\_pipeline.py -o ./output\_t30\_thresh -n 4 D:\Research\data\TCGA-BRCA\lnk\t30\\*.svs -c config\_first.ini --force
-
-Needs to be located here:
-
-HistoQC/UserInterface/Data/output\_t30\_thresh/TCGA-A2-A04X-01Z-00-DX1.E01A4522-67B3-4FEF-BD6B-99DFED9E7C85.svs/TCGA-A2-A04X-01Z-00-DX1.E01A4522-67B3-4FEF-BD6B-99DFED9E7C85.svs\_thumb\_small.png
-
-HistoQC makes a reasonable effort to do this by creating a symlink from the output directory to the data directory.
