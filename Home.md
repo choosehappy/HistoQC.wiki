@@ -162,6 +162,7 @@ In this example, we load the variable &quot;threshold&quot; from the file. If it
 | --- | --- |
 | s[&quot;warnings&quot;] | Append any warnings to this field and they will appear in the tsv file under the &quot;warnings&quot; column. Used for informing the user that things in a particular module may not have gone as expected |
 | s[&quot;filename&quot;] | The filename of the image |
+| s[&quot;seed&quot;] | The seed is used to initialize RNG for **ClassificationModule.byExampleWithFeatures** and **LocalTextureEstimationModule.estimateGreyComatrixFeatures** |
 | s[&quot;outdir&quot;] | The location of the directory for the particular image, useful for saving masks |
 | s[&quot;os\_handle&quot;] | The pre-opened openslide handle. It is possible to use this directly, but for more robust access, one might consider using the _getImgThumb_ described below |
 | s[&quot;image\_work\_size&quot;] | Discussed in the above section, specifies the default image working size |
@@ -218,7 +219,7 @@ To have the new image type appear in the front-end user interface, the suffix ne
 | SaveModule.py           | saveFinalMask                      | Saves both the output mask from HistoQC but also the overlay on the original image                                                                                                                                                                                           | 
 |                         | saveThumbnails                     | Save thumbnails for easier viewing. This needs to be completed for the UI to work                                                                                                                                                                                            | 
 | AnnotationModule.py  |  xmlMask | Loads an Aperio XML file to mask out regions of the image, limitating artifact detection and metric computation to solely regions of interest |
-
+| LocalTextureEstimationModule.py  |  estimateGreyComatrixFeatures | Estimate grey comatrix features for background or final images|
 
 # 8. Final notes
 
